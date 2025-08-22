@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Contador de Cliques</title>
+<style>
+  body { font-family: Arial; display: flex; flex-direction: column; align-items: center; padding-top: 50px; }
+  button { padding: 10px 20px; font-size: 16px; }
+</style>
+</head>
+<body>
+<h1>Contador: <span id="count">0</span></h1>
+<button onclick="increment()">Clique aqui</button>
+
+<script>
+let count = 0;
+function increment() {
+  count++;
+  document.getElementById('count').textContent = count;
+}
+</script>
+</body>
+</html>
+
+
+# Click Counter
+
+Simple project to count clicks on a button.  
+
+**How it works:**
+- Click the button to increase the counter.
+
+**Technologies:** HTML, CSS, JavaScript
